@@ -1,4 +1,4 @@
-# 🎬 AI Video Caption Generator
+#  AI Video Caption Generator
 
 > Smart video understanding powered by BLIP Transformer — upload any video, get an intelligent natural-language caption instantly.
 >
@@ -6,7 +6,7 @@
 > FRONTEND : https://glistening-bavarois-f92dd1.netlify.app/
 > BACKEND: https://video-captioning-app-pgo9.onrender.com
 
-## 🚀 Features
+##  Features
 
 - Upload `.mp4` / `.avi` video files
 - Automatic key-frame extraction via OpenCV
@@ -18,7 +18,7 @@
 
 ---
 
-## 🧠 Tech Stack
+##  Tech Stack
 
 | Layer       | Technology                        |
 |-------------|-----------------------------------|
@@ -30,7 +30,7 @@
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 video-caption-app/
@@ -46,7 +46,7 @@ video-caption-app/
 
 ---
 
-## 🖥️ Run Locally
+##  Run Locally
 
 ### 1. Backend
 
@@ -75,7 +75,7 @@ open index.html   # macOS
 
 ---
 
-## 🌐 Deployment Guide
+##  Deployment Guide
 
 ### Backend → Render
 
@@ -110,7 +110,7 @@ open index.html   # macOS
 
 ---
 
-## 🏭 Industry Use Cases
+##  Industry Use Cases
 
 - **Accessibility**: Auto-captioning for visually impaired users
 - **Media indexing**: Tag and search video libraries by content
@@ -120,6 +120,6 @@ open index.html   # macOS
 
 ---
 
-## 📄 License
+##  License
 
 MIT — see `LICENSE` for details.
